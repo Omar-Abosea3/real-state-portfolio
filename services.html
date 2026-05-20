@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Prestige Realty</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700;800&family=Changa:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style id="dynamic-color-styles">
+        @layer base {
+            :root {
+                --palette-primary: #1E3A8A;
+                --palette-secondary: #F59E0B;
+                --background-default: #F8FAFC;
+                --background-paper: #FFFFFF;
+                --text-primary: #0F172A;
+                --text-secondary: #64748B;
+                --text-tertiary: #FFFFFF;
+                --borders-main: #E2E8F0;
+            }
+
+            :dir(ltr) {
+                font-family: 'Lexend Deca', system-ui, sans-serif;
+            }
+
+            :dir(rtl) {
+                font-family: 'Changa', system-ui, sans-serif;
+            }
+        }
+
+        .bg-cp_palette_primary {
+            background-color: var(--palette-primary) !important;
+        }
+
+        .bg-cp_palette_secondary {
+            background-color: var(--palette-secondary) !important;
+        }
+
+        .bg-cp_background_default {
+            background-color: var(--background-default) !important;
+        }
+
+        .bg-cp_background_paper {
+            background-color: var(--background-paper) !important;
+        }
+
+        .text-cp_text_primary {
+            color: var(--text-primary) !important;
+        }
+
+        .text-cp_text_secondary {
+            color: var(--text-secondary) !important;
+        }
+
+        .text-cp_text_tertiary {
+            color: var(--text-tertiary) !important;
+        }
+
+        .border-cp_borders_main {
+            border-color: var(--borders-main) !important;
+        }
+
+        .hover\:bg-cp_palette_primary:hover {
+            background-color: var(--palette-primary) !important;
+        }
+
+        .hover\:bg-cp_palette_secondary:hover {
+            background-color: var(--palette-secondary) !important;
+        }
+
+        .hover\:text-cp_text_primary:hover {
+            color: var(--text-primary) !important;
+        }
+
+        .hover\:text-cp_text_secondary:hover {
+            color: var(--text-secondary) !important;
+        }
+
+        .hover\:text-cp_text_tertiary:hover {
+            color: var(--text-tertiary) !important;
+        }
+
+        .hover\:border-cp_borders_main:hover {
+            border-color: var(--borders-main) !important;
+        }
+
+        .text-cp_palette_primary {
+            color: var(--palette-primary) !important;
+        }
+
+        .border-cp_palette_primary {
+            border-color: var(--palette-primary) !important;
+        }
+
+        .hover\:text-cp_palette_primary:hover {
+            color: var(--palette-primary) !important;
+        }
+
+        .focus\:border-cp_palette_primary:focus {
+            border-color: var(--palette-primary) !important;
+        }
+    </style>
+</head>
+
+<body class="bg-cp_background_default">
+
+    <!-- Navbar -->
+    <header>
+        <nav class="bg-cp_background_paper border-b border-cp_borders_main fixed w-full top-0 z-50">
+            <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+                <a href="index.html" class="flex items-center gap-3">
+                    <img src="https://picsum.photos/seed/prestigelogo/40/40" alt="Prestige Realty Logo"
+                        class="h-10 w-10 rounded">
+                    <span class="text-xl font-bold text-cp_palette_primary">Prestige Realty</span>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="index.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Home</span></a>
+                    <a href="about.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>About</span></a>
+                    <a href="properties.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Properties</span></a>
+                    <a href="services.html"
+                        class="text-cp_palette_primary font-semibold hover:text-cp_palette_primary"><span>Services</span></a>
+                    <a href="contact.html"
+                        class="bg-cp_palette_primary text-cp_text_tertiary px-6 py-2 rounded-lg hover:bg-cp_palette_secondary"><span>Contact
+                            Us</span></a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <img src="https://picsum.photos/seed/menuicon/32/32" alt="Menu" class="h-8 w-8">
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+                <div class="flex flex-col gap-4">
+                    <a href="index.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Home</span></a>
+                    <a href="about.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>About</span></a>
+                    <a href="properties.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Properties</span></a>
+                    <a href="services.html"
+                        class="text-cp_palette_primary font-semibold hover:text-cp_palette_primary"><span>Services</span></a>
+                    <a href="contact.html"
+                        class="bg-cp_palette_primary text-cp_text_tertiary px-6 py-2 rounded-lg text-center hover:bg-cp_palette_secondary"><span>Contact
+                            Us</span></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Hero Banner -->
+        <section class="bg-cp_palette_primary pt-32 pb-16">
+            <div class="max-w-7xl mx-auto px-6 text-center" data-animate="fade-up">
+                <span class="text-cp_palette_secondary font-semibold text-sm uppercase tracking-wider">What We
+                    Offer</span>
+                <h1 class="text-4xl lg:text-5xl font-bold text-cp_text_tertiary mt-3">Our Services</h1>
+                <p class="text-cp_text_tertiary mt-4 max-w-2xl mx-auto opacity-80">Comprehensive real estate solutions
+                    tailored to meet your unique needs and goals.</p>
+            </div>
+        </section>
+
+        <!-- Services Grid Section -->
+        <section class="bg-cp_background_default py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div data-stagger-group="fade-up" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper p-8 rounded-2xl border border-cp_borders_main hover:shadow-lg transition-shadow">
+                        <img src="https://picsum.photos/seed/serv-sales/64/64" alt="Property Sales"
+                            class="h-16 w-16 mb-5 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-xl mb-3">Property Sales</h3>
+                        <p class="text-cp_text_secondary">Whether you are selling a cozy apartment or a luxury estate,
+                            our
+                            expert agents employ strategic marketing, professional staging advice, and targeted outreach
+                            to
+                            maximize your property's exposure and achieve the best possible sale price in the shortest
+                            time
+                            frame.</p>
+                        <a href="contact.html"
+                            class="mt-4 inline-block text-cp_palette_primary font-semibold hover:text-cp_palette_secondary"><span>Learn
+                                More</span></a>
+                    </div>
+                    <!-- Service 2 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper p-8 rounded-2xl border border-cp_borders_main hover:shadow-lg transition-shadow">
+                        <img src="https://picsum.photos/seed/serv-rental/64/64" alt="Property Rentals"
+                            class="h-16 w-16 mb-5 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-xl mb-3">Property Rentals</h3>
+                        <p class="text-cp_text_secondary">Finding the perfect rental has never been easier. Our rental
+                            team
+                            matches tenants with ideal properties, handling everything from viewings and applications to
+                            lease negotiations, ensuring a smooth and hassle-free experience for both landlords and
+                            tenants.
+                        </p>
+                        <a href="contact.html"
+                            class="mt-4 inline-block text-cp_palette_primary font-semibold hover:text-cp_palette_secondary"><span>Learn
+                                More</span></a>
+                    </div>
+                    <!-- Service 3 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper p-8 rounded-2xl border border-cp_borders_main hover:shadow-lg transition-shadow">
+                        <img src="https://picsum.photos/seed/serv-invest/64/64" alt="Investment Advisory"
+                            class="h-16 w-16 mb-5 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-xl mb-3">Investment Advisory</h3>
+                        <p class="text-cp_text_secondary">Our investment specialists provide data-driven insights and
+                            personalized strategies to help you build and grow your real estate portfolio. From market
+                            analysis and opportunity identification to risk assessment, we guide you toward smart,
+                            profitable investments.</p>
+                        <a href="contact.html"
+                            class="mt-4 inline-block text-cp_palette_primary font-semibold hover:text-cp_palette_secondary"><span>Learn
+                                More</span></a>
+                    </div>
+                    <!-- Service 4 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper p-8 rounded-2xl border border-cp_borders_main hover:shadow-lg transition-shadow">
+                        <img src="https://picsum.photos/seed/serv-manage/64/64" alt="Property Management"
+                            class="h-16 w-16 mb-5 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-xl mb-3">Property Management</h3>
+                        <p class="text-cp_text_secondary">Let us handle the day-to-day operations of your property. Our
+                            comprehensive management services include tenant screening, rent collection, maintenance
+                            coordination, and regular property inspections, giving you peace of mind and consistent
+                            returns.
+                        </p>
+                        <a href="contact.html"
+                            class="mt-4 inline-block text-cp_palette_primary font-semibold hover:text-cp_palette_secondary"><span>Learn
+                                More</span></a>
+                    </div>
+                    <!-- Service 5 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper p-8 rounded-2xl border border-cp_borders_main hover:shadow-lg transition-shadow">
+                        <img src="https://picsum.photos/seed/serv-value/64/64" alt="Property Valuation"
+                            class="h-16 w-16 mb-5 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-xl mb-3">Property Valuation</h3>
+                        <p class="text-cp_text_secondary">Get an accurate and comprehensive assessment of your
+                            property's
+                            market value. Our certified appraisers use advanced analytics, comparable market data, and
+                            on-site inspections to deliver precise valuations you can trust for buying, selling, or
+                            refinancing decisions.</p>
+                        <a href="contact.html"
+                            class="mt-4 inline-block text-cp_palette_primary font-semibold hover:text-cp_palette_secondary"><span>Learn
+                                More</span></a>
+                    </div>
+                    <!-- Service 6 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper p-8 rounded-2xl border border-cp_borders_main hover:shadow-lg transition-shadow">
+                        <img src="https://picsum.photos/seed/serv-consult/64/64" alt="Buying Consultation"
+                            class="h-16 w-16 mb-5 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-xl mb-3">Buying Consultation</h3>
+                        <p class="text-cp_text_secondary">Navigate the complex home buying process with confidence. Our
+                            dedicated buyer agents provide personalized guidance from initial search to closing, helping
+                            you
+                            understand neighborhoods, negotiate terms, and make informed decisions at every step.</p>
+                        <a href="contact.html"
+                            class="mt-4 inline-block text-cp_palette_primary font-semibold hover:text-cp_palette_secondary"><span>Learn
+                                More</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Process Section -->
+        <section class="bg-cp_background_paper py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12" data-animate="fade-up">
+                    <span class="text-cp_palette_primary font-semibold text-sm uppercase tracking-wider">How It
+                        Works</span>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-cp_text_primary mt-2">Our Process</h2>
+                    <p class="text-cp_text_secondary mt-4 max-w-2xl mx-auto">A simple, transparent approach to achieving
+                        your real estate goals from start to finish.</p>
+                </div>
+                <div data-stagger-group="fade-up" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Step 1 -->
+                    <div data-stagger-item class="text-center">
+                        <div
+                            class="bg-cp_palette_primary text-cp_text_tertiary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl font-bold">1</span>
+                        </div>
+                        <h3 class="text-cp_text_primary font-bold text-lg mb-2">Consultation</h3>
+                        <p class="text-cp_text_secondary">We start with a detailed conversation to understand your
+                            goals,
+                            preferences, budget, and timeline. This helps us create a personalized strategy for your
+                            real
+                            estate journey.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div data-stagger-item class="text-center">
+                        <div
+                            class="bg-cp_palette_primary text-cp_text_tertiary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl font-bold">2</span>
+                        </div>
+                        <h3 class="text-cp_text_primary font-bold text-lg mb-2">Research & Strategy</h3>
+                        <p class="text-cp_text_secondary">Our team conducts thorough market research, identifies the
+                            best
+                            opportunities, and develops a targeted plan to find your ideal property or maximize your
+                            sale
+                            price.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div data-stagger-item class="text-center">
+                        <div
+                            class="bg-cp_palette_primary text-cp_text_tertiary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl font-bold">3</span>
+                        </div>
+                        <h3 class="text-cp_text_primary font-bold text-lg mb-2">Execution</h3>
+                        <p class="text-cp_text_secondary">We execute the plan with precision, handling viewings,
+                            negotiations, paperwork, and all the details to ensure a smooth and successful transaction
+                            from
+                            offer to agreement.</p>
+                    </div>
+                    <!-- Step 4 -->
+                    <div data-stagger-item class="text-center">
+                        <div
+                            class="bg-cp_palette_secondary text-cp_text_primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl font-bold">4</span>
+                        </div>
+                        <h3 class="text-cp_text_primary font-bold text-lg mb-2">Closing & Beyond</h3>
+                        <p class="text-cp_text_secondary">We guide you through closing and settlement, then continue to
+                            support you with post-sale services, market updates, and any future real estate needs you
+                            may
+                            have.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Our Services Section -->
+        <section class="bg-cp_background_default py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div data-animate="fade-right">
+                        <img src="https://picsum.photos/seed/serviceimg/700/500" alt="Our Services"
+                            class="rounded-2xl w-full shadow-lg">
+                    </div>
+                    <div data-animate="fade-left">
+                        <span class="text-cp_palette_primary font-semibold text-sm uppercase tracking-wider">Why Choose
+                            Us</span>
+                        <h2 class="text-3xl lg:text-4xl font-bold text-cp_text_primary mt-2">A Partner You Can Trust
+                        </h2>
+                        <p class="text-cp_text_secondary mt-4">Choosing the right real estate partner makes all the
+                            difference. At Prestige Realty, we combine deep market knowledge with a genuine commitment
+                            to
+                            your success. Our approach is built on transparency, proactive communication, and a
+                            relentless
+                            drive to exceed your expectations.</p>
+                        <div class="mt-6 space-y-4">
+                            <div class="flex items-start gap-4">
+                                <img src="https://picsum.photos/seed/check1/32/32" alt="Check"
+                                    class="h-8 w-8 mt-0.5 rounded">
+                                <div>
+                                    <span class="text-cp_text_primary font-semibold block">Market-Leading
+                                        Expertise</span>
+                                    <span class="text-cp_text_secondary text-sm">Our agents undergo continuous training
+                                        and
+                                        hold advanced certifications to stay ahead of market trends and
+                                        regulations.</span>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <img src="https://picsum.photos/seed/check2/32/32" alt="Check"
+                                    class="h-8 w-8 mt-0.5 rounded">
+                                <div>
+                                    <span class="text-cp_text_primary font-semibold block">End-to-End Support</span>
+                                    <span class="text-cp_text_secondary text-sm">From the first consultation to well
+                                        after
+                                        closing, we are by your side with guidance, resources, and attentive
+                                        service.</span>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <img src="https://picsum.photos/seed/check3/32/32" alt="Check"
+                                    class="h-8 w-8 mt-0.5 rounded">
+                                <div>
+                                    <span class="text-cp_text_primary font-semibold block">Proven Track Record</span>
+                                    <span class="text-cp_text_secondary text-sm">Over 500 successful transactions and a
+                                        98%
+                                        client satisfaction rate speak to the quality and reliability of our
+                                        services.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="bg-cp_palette_secondary py-16">
+            <div class="max-w-7xl mx-auto px-6 text-center" data-animate="scale-up">
+                <h2 class="text-3xl lg:text-4xl font-bold text-cp_text_primary">Ready to Get Started?</h2>
+                <p class="text-cp_text_primary mt-4 max-w-2xl mx-auto opacity-80">Let our expert team guide you through
+                    every step of your real estate journey. Schedule a free consultation today.</p>
+                <div class="flex flex-wrap justify-center gap-4 mt-8">
+                    <a href="contact.html"
+                        class="bg-cp_palette_primary text-cp_text_tertiary px-8 py-3 rounded-lg font-semibold hover:bg-cp_text_primary"><span>Book
+                            Free Consultation</span></a>
+                    <a href="properties.html"
+                        class="border-2 border-cp_text_primary text-cp_text_primary px-8 py-3 rounded-lg font-semibold hover:bg-cp_text_primary hover:text-cp_background_paper"><span>View
+                            Properties</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-cp_palette_primary py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="https://picsum.photos/seed/prestigelogo/40/40" alt="Prestige Realty Logo"
+                            class="h-10 w-10 rounded">
+                        <span class="text-xl font-bold text-cp_text_tertiary">Prestige Realty</span>
+                    </div>
+                    <p class="text-cp_text_tertiary opacity-70">Your trusted partner in finding the perfect property.
+                        Over 15 years of excellence in real estate services.</p>
+                </div>
+                <div>
+                    <h4 class="text-cp_text_tertiary font-bold text-lg mb-4">Quick Links</h4>
+                    <div class="flex flex-col gap-2">
+                        <a href="index.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Home</span></a>
+                        <a href="about.html" class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>About
+                                Us</span></a>
+                        <a href="properties.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Properties</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Services</span></a>
+                        <a href="contact.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Contact</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-cp_text_tertiary font-bold text-lg mb-4">Our Services</h4>
+                    <div class="flex flex-col gap-2">
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Property Sales</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Property Rentals</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Investment
+                                Advisory</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Property
+                                Management</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-cp_text_tertiary font-bold text-lg mb-4">Contact Info</h4>
+                    <div class="flex flex-col gap-3">
+                        <div class="flex items-start gap-3">
+                            <img src="https://picsum.photos/seed/icon-location/24/24" alt="Location"
+                                class="h-6 w-6 mt-0.5 rounded">
+                            <span class="text-cp_text_tertiary opacity-70">123 Prestige Avenue, Beverly Hills, CA
+                                90210</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <img src="https://picsum.photos/seed/icon-phone/24/24" alt="Phone" class="h-6 w-6 rounded">
+                            <span class="text-cp_text_tertiary opacity-70">+1 (310) 555-0123</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <img src="https://picsum.photos/seed/icon-email/24/24" alt="Email" class="h-6 w-6 rounded">
+                            <span class="text-cp_text_tertiary opacity-70">info@prestigerealty.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="border-t border-white/20 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <span class="text-cp_text_tertiary opacity-60 text-sm">2024 Prestige Realty. All Rights Reserved.</span>
+                <div class="flex gap-4">
+                    <a href="#" class="opacity-60 hover:opacity-100"><img
+                            src="https://picsum.photos/seed/social-fb/24/24" alt="Facebook" class="h-6 w-6 rounded"></a>
+                    <a href="#" class="opacity-60 hover:opacity-100"><img
+                            src="https://picsum.photos/seed/social-tw/24/24" alt="Twitter" class="h-6 w-6 rounded"></a>
+                    <a href="#" class="opacity-60 hover:opacity-100"><img
+                            src="https://picsum.photos/seed/social-ig/24/24" alt="Instagram"
+                            class="h-6 w-6 rounded"></a>
+                    <a href="#" class="opacity-60 hover:opacity-100"><img
+                            src="https://picsum.photos/seed/social-li/24/24" alt="LinkedIn" class="h-6 w-6 rounded"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Mobile menu toggle
+            var menuBtn = document.getElementById('mobile-menu-btn');
+            var mobileMenu = document.getElementById('mobile-menu');
+            menuBtn.addEventListener('click', function () {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Animation configs
+            var animationTypes = {
+                'fade-up': { translateY: [60, 0], opacity: [0, 1] },
+                'fade-down': { translateY: [-60, 0], opacity: [0, 1] },
+                'fade-left': { translateX: [-60, 0], opacity: [0, 1] },
+                'fade-right': { translateX: [60, 0], opacity: [0, 1] },
+                'scale-up': { scale: [0.8, 1], opacity: [0, 1] },
+                'fade-in': { opacity: [0, 1] }
+            };
+
+            // Set initial hidden state
+            document.querySelectorAll('[data-animate]').forEach(function (el) {
+                el.style.opacity = '0';
+            });
+
+            document.querySelectorAll('[data-stagger-group]').forEach(function (group) {
+                group.querySelectorAll('[data-stagger-item]').forEach(function (item) {
+                    item.style.opacity = '0';
+                });
+            });
+
+            // Individual animations
+            var observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        var el = entry.target;
+                        var type = el.getAttribute('data-animate');
+                        var delay = parseInt(el.getAttribute('data-delay') || '0');
+                        var config = animationTypes[type] || animationTypes['fade-up'];
+
+                        anime({
+                            targets: el,
+                            translateY: config.translateY || [0, 0],
+                            translateX: config.translateX || [0, 0],
+                            scale: config.scale || [1, 1],
+                            opacity: config.opacity || [0, 1],
+                            duration: 900,
+                            easing: 'easeOutCubic',
+                            delay: delay
+                        });
+
+                        observer.unobserve(el);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('[data-animate]').forEach(function (el) {
+                observer.observe(el);
+            });
+
+            // Stagger group animations
+            var staggerObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        var group = entry.target;
+                        var type = group.getAttribute('data-stagger-group') || 'fade-up';
+                        var items = group.querySelectorAll('[data-stagger-item]');
+                        var config = animationTypes[type] || animationTypes['fade-up'];
+
+                        anime({
+                            targets: items,
+                            translateY: config.translateY || [0, 0],
+                            translateX: config.translateX || [0, 0],
+                            scale: config.scale || [1, 1],
+                            opacity: config.opacity || [0, 1],
+                            duration: 900,
+                            easing: 'easeOutCubic',
+                            delay: anime.stagger(150)
+                        });
+
+                        staggerObserver.unobserve(group);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('[data-stagger-group]').forEach(function (group) {
+                staggerObserver.observe(group);
+            });
+        });
+    </script>
+</body>
+
+</html>

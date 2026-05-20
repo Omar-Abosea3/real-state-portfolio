@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Prestige Realty</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700;800&family=Changa:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style id="dynamic-color-styles">
+        @layer base {
+            :root {
+                --palette-primary: #1E3A8A;
+                --palette-secondary: #F59E0B;
+                --background-default: #F8FAFC;
+                --background-paper: #FFFFFF;
+                --text-primary: #0F172A;
+                --text-secondary: #64748B;
+                --text-tertiary: #FFFFFF;
+                --borders-main: #E2E8F0;
+            }
+
+            :dir(ltr) {
+                font-family: 'Lexend Deca', system-ui, sans-serif;
+            }
+
+            :dir(rtl) {
+                font-family: 'Changa', system-ui, sans-serif;
+            }
+        }
+
+        .bg-cp_palette_primary {
+            background-color: var(--palette-primary) !important;
+        }
+
+        .bg-cp_palette_secondary {
+            background-color: var(--palette-secondary) !important;
+        }
+
+        .bg-cp_background_default {
+            background-color: var(--background-default) !important;
+        }
+
+        .bg-cp_background_paper {
+            background-color: var(--background-paper) !important;
+        }
+
+        .text-cp_text_primary {
+            color: var(--text-primary) !important;
+        }
+
+        .text-cp_text_secondary {
+            color: var(--text-secondary) !important;
+        }
+
+        .text-cp_text_tertiary {
+            color: var(--text-tertiary) !important;
+        }
+
+        .border-cp_borders_main {
+            border-color: var(--borders-main) !important;
+        }
+
+        .hover\:bg-cp_palette_primary:hover {
+            background-color: var(--palette-primary) !important;
+        }
+
+        .hover\:bg-cp_palette_secondary:hover {
+            background-color: var(--palette-secondary) !important;
+        }
+
+        .hover\:text-cp_text_primary:hover {
+            color: var(--text-primary) !important;
+        }
+
+        .hover\:text-cp_text_secondary:hover {
+            color: var(--text-secondary) !important;
+        }
+
+        .hover\:text-cp_text_tertiary:hover {
+            color: var(--text-tertiary) !important;
+        }
+
+        .hover\:border-cp_borders_main:hover {
+            border-color: var(--borders-main) !important;
+        }
+
+        .text-cp_palette_primary {
+            color: var(--palette-primary) !important;
+        }
+
+        .border-cp_palette_primary {
+            border-color: var(--palette-primary) !important;
+        }
+
+        .hover\:text-cp_palette_primary:hover {
+            color: var(--palette-primary) !important;
+        }
+
+        .focus\:border-cp_palette_primary:focus {
+            border-color: var(--palette-primary) !important;
+        }
+    </style>
+</head>
+
+<body class="bg-cp_background_default">
+
+    <!-- Navbar -->
+    <header>
+        <nav class="bg-cp_background_paper border-b border-cp_borders_main fixed w-full top-0 z-50">
+            <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+                <a href="index.html" class="flex items-center gap-3">
+                    <img src="https://picsum.photos/seed/prestigelogo/40/40" alt="Prestige Realty Logo"
+                        class="h-10 w-10 rounded">
+                    <span class="text-xl font-bold text-cp_palette_primary">Prestige Realty</span>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="index.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Home</span></a>
+                    <a href="about.html"
+                        class="text-cp_palette_primary font-semibold hover:text-cp_palette_primary"><span>About</span></a>
+                    <a href="properties.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Properties</span></a>
+                    <a href="services.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Services</span></a>
+                    <a href="contact.html"
+                        class="bg-cp_palette_primary text-cp_text_tertiary px-6 py-2 rounded-lg hover:bg-cp_palette_secondary"><span>Contact
+                            Us</span></a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <img src="https://picsum.photos/seed/menuicon/32/32" alt="Menu" class="h-8 w-8">
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+                <div class="flex flex-col gap-4">
+                    <a href="index.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Home</span></a>
+                    <a href="about.html"
+                        class="text-cp_palette_primary font-semibold hover:text-cp_palette_primary"><span>About</span></a>
+                    <a href="properties.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Properties</span></a>
+                    <a href="services.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Services</span></a>
+                    <a href="contact.html"
+                        class="bg-cp_palette_primary text-cp_text_tertiary px-6 py-2 rounded-lg text-center hover:bg-cp_palette_secondary"><span>Contact
+                            Us</span></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Hero Banner -->
+        <section class="bg-cp_palette_primary pt-32 pb-16">
+            <div class="max-w-7xl mx-auto px-6 text-center" data-animate="fade-up">
+                <span class="text-cp_palette_secondary font-semibold text-sm uppercase tracking-wider">Who We Are</span>
+                <h1 class="text-4xl lg:text-5xl font-bold text-cp_text_tertiary mt-3">About Prestige Realty</h1>
+                <p class="text-cp_text_tertiary mt-4 max-w-2xl mx-auto opacity-80">Building trust and delivering
+                    excellence
+                    in real estate for over fifteen years.</p>
+            </div>
+        </section>
+
+        <!-- Our Story Section -->
+        <section class="bg-cp_background_default py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div data-animate="fade-right">
+                        <img src="https://picsum.photos/seed/ourstory/700/500" alt="Our Story"
+                            class="rounded-2xl w-full shadow-lg">
+                    </div>
+                    <div data-animate="fade-left">
+                        <span class="text-cp_palette_primary font-semibold text-sm uppercase tracking-wider">Our
+                            Journey</span>
+                        <h2 class="text-3xl lg:text-4xl font-bold text-cp_text_primary mt-2">A Legacy of Excellence</h2>
+                        <p class="text-cp_text_secondary mt-4">Founded in 2009, Prestige Realty began with a simple
+                            vision:
+                            to transform the real estate experience from a stressful transaction into an exciting
+                            journey.
+                            Our founders, a team of passionate real estate professionals, recognized that buying or
+                            selling
+                            a home is one of the most significant decisions in a person's life, and they set out to make
+                            it
+                            a remarkable one.</p>
+                        <p class="text-cp_text_secondary mt-4">Over the years, we have grown from a small local agency
+                            into
+                            a recognized leader in the real estate market. Our commitment to personalized service,
+                            market
+                            expertise, and unwavering integrity has earned us the trust of over 1,200 clients and
+                            counting.
+                            Every property we handle receives the same level of dedication, whether it is a cozy starter
+                            home or a luxury estate.</p>
+                        <p class="text-cp_text_secondary mt-4">Today, Prestige Realty operates across multiple states
+                            with a
+                            team of over 50 experienced agents, each bringing specialized local knowledge and a genuine
+                            passion for helping people find their perfect home.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission & Vision Section -->
+        <section class="bg-cp_background_paper py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div data-stagger-group="fade-up" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Mission -->
+                    <div data-stagger-item
+                        class="bg-cp_background_default p-10 rounded-2xl border border-cp_borders_main">
+                        <img src="https://picsum.photos/seed/icon-mission/64/64" alt="Mission"
+                            class="h-16 w-16 mb-4 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-2xl mb-4">Our Mission</h3>
+                        <p class="text-cp_text_secondary">To deliver an exceptional real estate experience by combining
+                            deep
+                            market expertise with personalized client care. We strive to make every transaction smooth,
+                            transparent, and rewarding, ensuring that each client feels informed, confident, and
+                            satisfied
+                            throughout their property journey. Our mission drives every decision we make and every
+                            relationship we build.</p>
+                    </div>
+                    <!-- Vision -->
+                    <div data-stagger-item
+                        class="bg-cp_background_default p-10 rounded-2xl border border-cp_borders_main">
+                        <img src="https://picsum.photos/seed/icon-vision/64/64" alt="Vision"
+                            class="h-16 w-16 mb-4 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-2xl mb-4">Our Vision</h3>
+                        <p class="text-cp_text_secondary">To be the most trusted and innovative real estate agency in
+                            the
+                            nation, recognized for setting new standards in client satisfaction, community impact, and
+                            market leadership. We envision a future where finding the perfect home is a joyful
+                            experience
+                            accessible to everyone, powered by technology, guided by expertise, and grounded in genuine
+                            human connection.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="bg-cp_background_default py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12" data-animate="fade-up">
+                    <span class="text-cp_palette_primary font-semibold text-sm uppercase tracking-wider">Our Team</span>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-cp_text_primary mt-2">Meet the Experts</h2>
+                    <p class="text-cp_text_secondary mt-4 max-w-2xl mx-auto">Our dedicated professionals bring passion,
+                        expertise, and commitment to every client interaction.</p>
+                </div>
+                <div data-stagger-group="fade-up" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Team Member 1 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper rounded-2xl overflow-hidden border border-cp_borders_main text-center">
+                        <img src="https://picsum.photos/seed/team1/400/400" alt="James Mitchell"
+                            class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-cp_text_primary font-bold text-lg">James Mitchell</h3>
+                            <span class="text-cp_palette_primary text-sm font-semibold">Founder & CEO</span>
+                            <p class="text-cp_text_secondary text-sm mt-2">20+ years in luxury real estate. Leading the
+                                company vision and client relationships.</p>
+                        </div>
+                    </div>
+                    <!-- Team Member 2 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper rounded-2xl overflow-hidden border border-cp_borders_main text-center">
+                        <img src="https://picsum.photos/seed/team2/400/400" alt="Sofia Martinez"
+                            class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-cp_text_primary font-bold text-lg">Sofia Martinez</h3>
+                            <span class="text-cp_palette_primary text-sm font-semibold">Lead Sales Agent</span>
+                            <p class="text-cp_text_secondary text-sm mt-2">Specialist in residential properties with a
+                                record of 200+ successful closings.</p>
+                        </div>
+                    </div>
+                    <!-- Team Member 3 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper rounded-2xl overflow-hidden border border-cp_borders_main text-center">
+                        <img src="https://picsum.photos/seed/team3/400/400" alt="David Park"
+                            class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-cp_text_primary font-bold text-lg">David Park</h3>
+                            <span class="text-cp_palette_primary text-sm font-semibold">Investment Advisor</span>
+                            <p class="text-cp_text_secondary text-sm mt-2">Expert in commercial and investment
+                                properties
+                                with sharp market analysis skills.</p>
+                        </div>
+                    </div>
+                    <!-- Team Member 4 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper rounded-2xl overflow-hidden border border-cp_borders_main text-center">
+                        <img src="https://picsum.photos/seed/team4/400/400" alt="Rachel Thompson"
+                            class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-cp_text_primary font-bold text-lg">Rachel Thompson</h3>
+                            <span class="text-cp_palette_primary text-sm font-semibold">Client Relations Manager</span>
+                            <p class="text-cp_text_secondary text-sm mt-2">Ensuring every client receives white-glove
+                                service from start to finish and beyond.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Values Section -->
+        <section class="bg-cp_background_paper py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12" data-animate="fade-up">
+                    <span class="text-cp_palette_primary font-semibold text-sm uppercase tracking-wider">What Drives
+                        Us</span>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-cp_text_primary mt-2">Our Core Values</h2>
+                    <p class="text-cp_text_secondary mt-4 max-w-2xl mx-auto">These principles guide every interaction,
+                        decision, and commitment we make at Prestige Realty.</p>
+                </div>
+                <div data-stagger-group="fade-up" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Value 1 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_default p-8 rounded-2xl border border-cp_borders_main text-center">
+                        <img src="https://picsum.photos/seed/icon-integrity/64/64" alt="Integrity"
+                            class="h-16 w-16 mx-auto mb-4 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-lg mb-3">Integrity</h3>
+                        <p class="text-cp_text_secondary text-sm">We uphold the highest ethical standards in every
+                            transaction, ensuring honesty and transparency at all times.</p>
+                    </div>
+                    <!-- Value 2 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_default p-8 rounded-2xl border border-cp_borders_main text-center">
+                        <img src="https://picsum.photos/seed/icon-excellence/64/64" alt="Excellence"
+                            class="h-16 w-16 mx-auto mb-4 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-lg mb-3">Excellence</h3>
+                        <p class="text-cp_text_secondary text-sm">We pursue outstanding results in everything we do,
+                            constantly raising the bar for quality and service delivery.</p>
+                    </div>
+                    <!-- Value 3 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_default p-8 rounded-2xl border border-cp_borders_main text-center">
+                        <img src="https://picsum.photos/seed/icon-community/64/64" alt="Community"
+                            class="h-16 w-16 mx-auto mb-4 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-lg mb-3">Community</h3>
+                        <p class="text-cp_text_secondary text-sm">We invest in the communities we serve, building
+                            lasting
+                            relationships and contributing to neighborhood growth.</p>
+                    </div>
+                    <!-- Value 4 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_default p-8 rounded-2xl border border-cp_borders_main text-center">
+                        <img src="https://picsum.photos/seed/icon-innovation/64/64" alt="Innovation"
+                            class="h-16 w-16 mx-auto mb-4 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-lg mb-3">Innovation</h3>
+                        <p class="text-cp_text_secondary text-sm">We embrace new technologies and creative strategies to
+                            provide our clients with a competitive edge in the market.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="bg-cp_palette_secondary py-16">
+            <div class="max-w-7xl mx-auto px-6 text-center" data-animate="scale-up">
+                <h2 class="text-3xl lg:text-4xl font-bold text-cp_text_primary">Join the Prestige Family</h2>
+                <p class="text-cp_text_primary mt-4 max-w-2xl mx-auto opacity-80">Whether you are buying, selling, or
+                    investing, our team is ready to deliver an exceptional real estate experience tailored to your
+                    needs.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4 mt-8">
+                    <a href="contact.html"
+                        class="bg-cp_palette_primary text-cp_text_tertiary px-8 py-3 rounded-lg font-semibold hover:bg-cp_text_primary"><span>Get
+                            In Touch</span></a>
+                    <a href="properties.html"
+                        class="border-2 border-cp_text_primary text-cp_text_primary px-8 py-3 rounded-lg font-semibold hover:bg-cp_text_primary hover:text-cp_background_paper"><span>View
+                            Properties</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-cp_palette_primary py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="https://picsum.photos/seed/prestigelogo/40/40" alt="Prestige Realty Logo"
+                            class="h-10 w-10 rounded">
+                        <span class="text-xl font-bold text-cp_text_tertiary">Prestige Realty</span>
+                    </div>
+                    <p class="text-cp_text_tertiary opacity-70">Your trusted partner in finding the perfect property.
+                        Over 15 years of excellence in real estate services.</p>
+                </div>
+                <div>
+                    <h4 class="text-cp_text_tertiary font-bold text-lg mb-4">Quick Links</h4>
+                    <div class="flex flex-col gap-2">
+                        <a href="index.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Home</span></a>
+                        <a href="about.html" class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>About
+                                Us</span></a>
+                        <a href="properties.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Properties</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Services</span></a>
+                        <a href="contact.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Contact</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-cp_text_tertiary font-bold text-lg mb-4">Our Services</h4>
+                    <div class="flex flex-col gap-2">
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Property Sales</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Property Rentals</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Investment
+                                Advisory</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Property
+                                Management</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-cp_text_tertiary font-bold text-lg mb-4">Contact Info</h4>
+                    <div class="flex flex-col gap-3">
+                        <div class="flex items-start gap-3">
+                            <img src="https://picsum.photos/seed/icon-location/24/24" alt="Location"
+                                class="h-6 w-6 mt-0.5 rounded">
+                            <span class="text-cp_text_tertiary opacity-70">123 Prestige Avenue, Beverly Hills, CA
+                                90210</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <img src="https://picsum.photos/seed/icon-phone/24/24" alt="Phone" class="h-6 w-6 rounded">
+                            <span class="text-cp_text_tertiary opacity-70">+1 (310) 555-0123</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <img src="https://picsum.photos/seed/icon-email/24/24" alt="Email" class="h-6 w-6 rounded">
+                            <span class="text-cp_text_tertiary opacity-70">info@prestigerealty.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="border-t border-white/20 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <span class="text-cp_text_tertiary opacity-60 text-sm">2024 Prestige Realty. All Rights Reserved.</span>
+                <div class="flex gap-4">
+                    <a href="#" class="opacity-60 hover:opacity-100"><img
+                            src="https://picsum.photos/seed/social-fb/24/24" alt="Facebook" class="h-6 w-6 rounded"></a>
+                    <a href="#" class="opacity-60 hover:opacity-100"><img
+                            src="https://picsum.photos/seed/social-tw/24/24" alt="Twitter" class="h-6 w-6 rounded"></a>
+                    <a href="#" class="opacity-60 hover:opacity-100"><img
+                            src="https://picsum.photos/seed/social-ig/24/24" alt="Instagram"
+                            class="h-6 w-6 rounded"></a>
+                    <a href="#" class="opacity-60 hover:opacity-100"><img
+                            src="https://picsum.photos/seed/social-li/24/24" alt="LinkedIn" class="h-6 w-6 rounded"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Mobile menu toggle
+            var menuBtn = document.getElementById('mobile-menu-btn');
+            var mobileMenu = document.getElementById('mobile-menu');
+            menuBtn.addEventListener('click', function () {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Animation configs
+            var animationTypes = {
+                'fade-up': { translateY: [60, 0], opacity: [0, 1] },
+                'fade-down': { translateY: [-60, 0], opacity: [0, 1] },
+                'fade-left': { translateX: [-60, 0], opacity: [0, 1] },
+                'fade-right': { translateX: [60, 0], opacity: [0, 1] },
+                'scale-up': { scale: [0.8, 1], opacity: [0, 1] },
+                'fade-in': { opacity: [0, 1] }
+            };
+
+            // Set initial hidden state
+            document.querySelectorAll('[data-animate]').forEach(function (el) {
+                el.style.opacity = '0';
+            });
+
+            document.querySelectorAll('[data-stagger-group]').forEach(function (group) {
+                group.querySelectorAll('[data-stagger-item]').forEach(function (item) {
+                    item.style.opacity = '0';
+                });
+            });
+
+            // Individual animations
+            var observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        var el = entry.target;
+                        var type = el.getAttribute('data-animate');
+                        var delay = parseInt(el.getAttribute('data-delay') || '0');
+                        var config = animationTypes[type] || animationTypes['fade-up'];
+
+                        anime({
+                            targets: el,
+                            translateY: config.translateY || [0, 0],
+                            translateX: config.translateX || [0, 0],
+                            scale: config.scale || [1, 1],
+                            opacity: config.opacity || [0, 1],
+                            duration: 900,
+                            easing: 'easeOutCubic',
+                            delay: delay
+                        });
+
+                        observer.unobserve(el);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('[data-animate]').forEach(function (el) {
+                observer.observe(el);
+            });
+
+            // Stagger group animations
+            var staggerObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        var group = entry.target;
+                        var type = group.getAttribute('data-stagger-group') || 'fade-up';
+                        var items = group.querySelectorAll('[data-stagger-item]');
+                        var config = animationTypes[type] || animationTypes['fade-up'];
+
+                        anime({
+                            targets: items,
+                            translateY: config.translateY || [0, 0],
+                            translateX: config.translateX || [0, 0],
+                            scale: config.scale || [1, 1],
+                            opacity: config.opacity || [0, 1],
+                            duration: 900,
+                            easing: 'easeOutCubic',
+                            delay: anime.stagger(150)
+                        });
+
+                        staggerObserver.unobserve(group);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('[data-stagger-group]').forEach(function (group) {
+                staggerObserver.observe(group);
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestige Realty - Your Dream Home Awaits</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700;800&family=Changa:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style id="dynamic-color-styles">
+        @layer base {
+            :root {
+                --palette-primary: #1E3A8A;
+                --palette-secondary: #F59E0B;
+                --background-default: #F8FAFC;
+                --background-paper: #FFFFFF;
+                --text-primary: #0F172A;
+                --text-secondary: #64748B;
+                --text-tertiary: #FFFFFF;
+                --borders-main: #E2E8F0;
+            }
+
+            :dir(ltr) {
+                font-family: 'Lexend Deca', system-ui, sans-serif;
+            }
+
+            :dir(rtl) {
+                font-family: 'Changa', system-ui, sans-serif;
+            }
+        }
+
+        .bg-cp_palette_primary {
+            background-color: var(--palette-primary) !important;
+        }
+
+        .bg-cp_palette_secondary {
+            background-color: var(--palette-secondary) !important;
+        }
+
+        .bg-cp_background_default {
+            background-color: var(--background-default) !important;
+        }
+
+        .bg-cp_background_paper {
+            background-color: var(--background-paper) !important;
+        }
+
+        .text-cp_text_primary {
+            color: var(--text-primary) !important;
+        }
+
+        .text-cp_text_secondary {
+            color: var(--text-secondary) !important;
+        }
+
+        .text-cp_text_tertiary {
+            color: var(--text-tertiary) !important;
+        }
+
+        .border-cp_borders_main {
+            border-color: var(--borders-main) !important;
+        }
+
+        .hover\:bg-cp_palette_primary:hover {
+            background-color: var(--palette-primary) !important;
+        }
+
+        .hover\:bg-cp_palette_secondary:hover {
+            background-color: var(--palette-secondary) !important;
+        }
+
+        .hover\:text-cp_text_primary:hover {
+            color: var(--text-primary) !important;
+        }
+
+        .hover\:text-cp_text_secondary:hover {
+            color: var(--text-secondary) !important;
+        }
+
+        .hover\:text-cp_text_tertiary:hover {
+            color: var(--text-tertiary) !important;
+        }
+
+        .hover\:border-cp_borders_main:hover {
+            border-color: var(--borders-main) !important;
+        }
+
+        .text-cp_palette_primary {
+            color: var(--palette-primary) !important;
+        }
+
+        .border-cp_palette_primary {
+            border-color: var(--palette-primary) !important;
+        }
+
+        .hover\:text-cp_palette_primary:hover {
+            color: var(--palette-primary) !important;
+        }
+
+        .focus\:border-cp_palette_primary:focus {
+            border-color: var(--palette-primary) !important;
+        }
+    </style>
+</head>
+
+<body class="bg-cp_background_default">
+
+    <!-- Navbar -->
+    <header>
+        <nav class="bg-cp_background_paper border-b border-cp_borders_main fixed w-full top-0 z-50">
+            <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+                <a href="index.html" class="flex items-center gap-3">
+                    <img src="https://picsum.photos/seed/prestigelogo/40/40" alt="Prestige Realty Logo"
+                        class="h-10 w-10 rounded">
+                    <span class="text-xl font-bold text-cp_palette_primary">Prestige Realty</span>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="index.html"
+                        class="text-cp_palette_primary font-semibold hover:text-cp_palette_primary"><span>Home</span></a>
+                    <a href="about.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>About</span></a>
+                    <a href="properties.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Properties</span></a>
+                    <a href="services.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Services</span></a>
+                    <a href="contact.html"
+                        class="bg-cp_palette_primary text-cp_text_tertiary px-6 py-2 rounded-lg hover:bg-cp_palette_secondary"><span>Contact
+                            Us</span></a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <img src="https://picsum.photos/seed/menuicon/32/32" alt="Menu" class="h-8 w-8">
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+                <div class="flex flex-col gap-4">
+                    <a href="index.html"
+                        class="text-cp_palette_primary font-semibold hover:text-cp_palette_primary"><span>Home</span></a>
+                    <a href="about.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>About</span></a>
+                    <a href="properties.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Properties</span></a>
+                    <a href="services.html"
+                        class="text-cp_text_primary hover:text-cp_palette_primary"><span>Services</span></a>
+                    <a href="contact.html"
+                        class="bg-cp_palette_primary text-cp_text_tertiary px-6 py-2 rounded-lg text-center hover:bg-cp_palette_secondary"><span>Contact
+                            Us</span></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-cp_palette_primary pt-32 pb-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div data-animate="fade-right">
+                        <span
+                            class="bg-cp_palette_secondary text-cp_text_primary px-4 py-1 rounded-full text-sm font-semibold">#1
+                            Real Estate Agency</span>
+                        <h1 class="text-4xl lg:text-6xl font-bold text-cp_text_tertiary mt-6 leading-tight">Find Your
+                            Perfect <span class="text-cp_palette_secondary">Dream Home</span></h1>
+                        <p class="text-cp_text_tertiary mt-6 text-lg opacity-80">Discover exceptional properties in
+                            prime
+                            locations. Our expert team guides you through every step of your real estate journey with
+                            personalized service and unmatched market knowledge.</p>
+                        <div class="flex flex-wrap gap-4 mt-8">
+                            <a href="properties.html"
+                                class="bg-cp_palette_secondary text-cp_text_primary px-8 py-3 rounded-lg font-semibold hover:bg-cp_background_default"><span>Browse
+                                    Properties</span></a>
+                            <a href="contact.html"
+                                class="border-2 border-cp_text_tertiary text-cp_text_tertiary px-8 py-3 rounded-lg font-semibold hover:bg-cp_text_tertiary hover:text-cp_palette_primary"><span>Get
+                                    Consultation</span></a>
+                        </div>
+                    </div>
+                    <div data-animate="fade-left">
+                        <img src="https://picsum.photos/seed/hero-house/700/500" alt="Luxury Home"
+                            class="rounded-2xl shadow-2xl w-full">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Properties Section -->
+        <section class="bg-cp_background_default py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12" data-animate="fade-up">
+                    <span class="text-cp_palette_primary font-semibold text-sm uppercase tracking-wider">Our
+                        Portfolio</span>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-cp_text_primary mt-2">Featured Properties</h2>
+                    <p class="text-cp_text_secondary mt-4 max-w-2xl mx-auto">Hand-picked selections from our exclusive
+                        collection of premium real estate opportunities across the region.</p>
+                </div>
+                <div data-stagger-group="fade-up" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Property 1 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper rounded-2xl overflow-hidden border border-cp_borders_main hover:shadow-lg transition-shadow">
+                        <img src="https://picsum.photos/seed/prop1/600/400" alt="Modern Villa"
+                            class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-cp_palette_secondary font-bold text-xl">$1,250,000</span>
+                                <span
+                                    class="bg-cp_background_default text-cp_text_secondary text-xs px-3 py-1 rounded-full">For
+                                    Sale</span>
+                            </div>
+                            <h3 class="text-cp_text_primary font-bold text-lg">Modern Villa with Pool</h3>
+                            <p class="text-cp_text_secondary text-sm mt-1">Beverly Hills, CA</p>
+                            <div class="flex gap-4 mt-4 text-cp_text_secondary text-sm">
+                                <span>4 Beds</span>
+                                <span>3 Baths</span>
+                                <span>3,200 sqft</span>
+                            </div>
+                            <a href="properties.html"
+                                class="mt-4 inline-block text-cp_palette_primary font-semibold hover:text-cp_palette_secondary"><span>View
+                                    Details</span></a>
+                        </div>
+                    </div>
+                    <!-- Property 2 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper rounded-2xl overflow-hidden border border-cp_borders_main hover:shadow-lg transition-shadow">
+                        <img src="https://picsum.photos/seed/prop2/600/400" alt="Downtown Penthouse"
+                            class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-cp_palette_secondary font-bold text-xl">$890,000</span>
+                                <span
+                                    class="bg-cp_background_default text-cp_text_secondary text-xs px-3 py-1 rounded-full">For
+                                    Sale</span>
+                            </div>
+                            <h3 class="text-cp_text_primary font-bold text-lg">Downtown Penthouse</h3>
+                            <p class="text-cp_text_secondary text-sm mt-1">Manhattan, NY</p>
+                            <div class="flex gap-4 mt-4 text-cp_text_secondary text-sm">
+                                <span>3 Beds</span>
+                                <span>2 Baths</span>
+                                <span>2,100 sqft</span>
+                            </div>
+                            <a href="properties.html"
+                                class="mt-4 inline-block text-cp_palette_primary font-semibold hover:text-cp_palette_secondary"><span>View
+                                    Details</span></a>
+                        </div>
+                    </div>
+                    <!-- Property 3 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper rounded-2xl overflow-hidden border border-cp_borders_main hover:shadow-lg transition-shadow">
+                        <img src="https://picsum.photos/seed/prop3/600/400" alt="Suburban Family Home"
+                            class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-cp_palette_secondary font-bold text-xl">$575,000</span>
+                                <span
+                                    class="bg-cp_background_default text-cp_text_secondary text-xs px-3 py-1 rounded-full">For
+                                    Sale</span>
+                            </div>
+                            <h3 class="text-cp_text_primary font-bold text-lg">Suburban Family Home</h3>
+                            <p class="text-cp_text_secondary text-sm mt-1">Austin, TX</p>
+                            <div class="flex gap-4 mt-4 text-cp_text_secondary text-sm">
+                                <span>5 Beds</span>
+                                <span>4 Baths</span>
+                                <span>4,000 sqft</span>
+                            </div>
+                            <a href="properties.html"
+                                class="mt-4 inline-block text-cp_palette_primary font-semibold hover:text-cp_palette_secondary"><span>View
+                                    Details</span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-10" data-animate="fade-up">
+                    <a href="properties.html"
+                        class="bg-cp_palette_primary text-cp_text_tertiary px-8 py-3 rounded-lg font-semibold hover:bg-cp_palette_secondary hover:text-cp_text_primary"><span>View
+                            All Properties</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="bg-cp_palette_primary py-16">
+            <div class="max-w-7xl mx-auto px-6">
+                <div data-stagger-group="scale-up" class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                    <div data-stagger-item class="p-6">
+                        <h3 class="text-4xl lg:text-5xl font-bold text-cp_palette_secondary">500+</h3>
+                        <span class="text-cp_text_tertiary mt-2 block opacity-80">Properties Sold</span>
+                    </div>
+                    <div data-stagger-item class="p-6">
+                        <h3 class="text-4xl lg:text-5xl font-bold text-cp_palette_secondary">15+</h3>
+                        <span class="text-cp_text_tertiary mt-2 block opacity-80">Years Experience</span>
+                    </div>
+                    <div data-stagger-item class="p-6">
+                        <h3 class="text-4xl lg:text-5xl font-bold text-cp_palette_secondary">1,200+</h3>
+                        <span class="text-cp_text_tertiary mt-2 block opacity-80">Happy Clients</span>
+                    </div>
+                    <div data-stagger-item class="p-6">
+                        <h3 class="text-4xl lg:text-5xl font-bold text-cp_palette_secondary">50+</h3>
+                        <span class="text-cp_text_tertiary mt-2 block opacity-80">Expert Agents</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="bg-cp_background_default py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12" data-animate="fade-up">
+                    <span class="text-cp_palette_primary font-semibold text-sm uppercase tracking-wider">Why Prestige
+                        Realty</span>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-cp_text_primary mt-2">Why Choose Us</h2>
+                    <p class="text-cp_text_secondary mt-4 max-w-2xl mx-auto">We deliver unmatched expertise, dedication,
+                        and
+                        results in every real estate transaction we handle.</p>
+                </div>
+                <div data-stagger-group="fade-up" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Feature 1 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper p-8 rounded-2xl border border-cp_borders_main text-center">
+                        <img src="https://picsum.photos/seed/icon-expert/64/64" alt="Expert Guidance"
+                            class="h-16 w-16 mx-auto mb-4 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-xl mb-3">Expert Guidance</h3>
+                        <p class="text-cp_text_secondary">Our seasoned agents bring decades of local market knowledge to
+                            help you make informed decisions and secure the best deals.</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper p-8 rounded-2xl border border-cp_borders_main text-center">
+                        <img src="https://picsum.photos/seed/icon-personalized/64/64" alt="Personalized Service"
+                            class="h-16 w-16 mx-auto mb-4 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-xl mb-3">Personalized Service</h3>
+                        <p class="text-cp_text_secondary">Every client receives a tailored experience. We listen to your
+                            needs, preferences, and budget to find the perfect property match.</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_paper p-8 rounded-2xl border border-cp_borders_main text-center">
+                        <img src="https://picsum.photos/seed/icon-trusted/64/64" alt="Trusted Results"
+                            class="h-16 w-16 mx-auto mb-4 rounded">
+                        <h3 class="text-cp_text_primary font-bold text-xl mb-3">Trusted Results</h3>
+                        <p class="text-cp_text_secondary">With a proven track record of over 500 successful sales, our
+                            reputation for integrity and results speaks for itself.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="bg-cp_background_paper py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12" data-animate="fade-up">
+                    <span
+                        class="text-cp_palette_primary font-semibold text-sm uppercase tracking-wider">Testimonials</span>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-cp_text_primary mt-2">What Our Clients Say</h2>
+                    <p class="text-cp_text_secondary mt-4 max-w-2xl mx-auto">Hear from the families and individuals who
+                        found their dream homes through Prestige Realty.</p>
+                </div>
+                <div data-stagger-group="fade-up" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_default p-8 rounded-2xl border border-cp_borders_main">
+                        <img src="https://picsum.photos/seed/stars/120/24" alt="5 Stars" class="h-6 mb-4">
+                        <p class="text-cp_text_secondary italic">"Prestige Realty made our home buying experience
+                            seamless.
+                            Their team understood exactly what we were looking for and found us the perfect family home
+                            within our budget."</p>
+                        <div class="flex items-center gap-3 mt-6">
+                            <img src="https://picsum.photos/seed/client1/48/48" alt="Sarah Johnson"
+                                class="h-12 w-12 rounded-full">
+                            <div>
+                                <span class="text-cp_text_primary font-semibold block">Sarah Johnson</span>
+                                <span class="text-cp_text_secondary text-sm">Homeowner, Beverly Hills</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_default p-8 rounded-2xl border border-cp_borders_main">
+                        <img src="https://picsum.photos/seed/stars/120/24" alt="5 Stars" class="h-6 mb-4">
+                        <p class="text-cp_text_secondary italic">"As a first-time buyer, I was nervous about the
+                            process.
+                            The Prestige team guided me every step of the way and made everything easy to understand.
+                            Highly
+                            recommended!"</p>
+                        <div class="flex items-center gap-3 mt-6">
+                            <img src="https://picsum.photos/seed/client2/48/48" alt="Michael Chen"
+                                class="h-12 w-12 rounded-full">
+                            <div>
+                                <span class="text-cp_text_primary font-semibold block">Michael Chen</span>
+                                <span class="text-cp_text_secondary text-sm">First-time Buyer, Manhattan</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div data-stagger-item
+                        class="bg-cp_background_default p-8 rounded-2xl border border-cp_borders_main">
+                        <img src="https://picsum.photos/seed/stars/120/24" alt="5 Stars" class="h-6 mb-4">
+                        <p class="text-cp_text_secondary italic">"We sold our property above asking price in just two
+                            weeks.
+                            The marketing strategy and negotiation skills of the Prestige team are truly exceptional."
+                        </p>
+                        <div class="flex items-center gap-3 mt-6">
+                            <img src="https://picsum.photos/seed/client3/48/48" alt="Emily Roberts"
+                                class="h-12 w-12 rounded-full">
+                            <div>
+                                <span class="text-cp_text_primary font-semibold block">Emily Roberts</span>
+                                <span class="text-cp_text_secondary text-sm">Property Seller, Austin</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="bg-cp_palette_secondary py-16">
+            <div class="max-w-7xl mx-auto px-6 text-center" data-animate="scale-up">
+                <h2 class="text-3xl lg:text-4xl font-bold text-cp_text_primary">Ready to Find Your Dream Home?</h2>
+                <p class="text-cp_text_primary mt-4 max-w-2xl mx-auto opacity-80">Schedule a free consultation with our
+                    expert agents today and take the first step towards your perfect property.</p>
+                <div class="flex flex-wrap justify-center gap-4 mt-8">
+                    <a href="contact.html"
+                        class="bg-cp_palette_primary text-cp_text_tertiary px-8 py-3 rounded-lg font-semibold hover:bg-cp_text_primary"><span>Book
+                            Consultation</span></a>
+                    <a href="properties.html"
+                        class="border-2 border-cp_text_primary text-cp_text_primary px-8 py-3 rounded-lg font-semibold hover:bg-cp_text_primary hover:text-cp_background_paper"><span>Browse
+                            Listings</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-cp_palette_primary py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="https://picsum.photos/seed/prestigelogo/40/40" alt="Prestige Realty Logo"
+                            class="h-10 w-10 rounded">
+                        <span class="text-xl font-bold text-cp_text_tertiary">Prestige Realty</span>
+                    </div>
+                    <p class="text-cp_text_tertiary opacity-70">Your trusted partner in finding the perfect property.
+                        Over 15 years of excellence in real estate services.</p>
+                </div>
+                <div>
+                    <h4 class="text-cp_text_tertiary font-bold text-lg mb-4">Quick Links</h4>
+                    <div class="flex flex-col gap-2">
+                        <a href="index.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Home</span></a>
+                        <a href="about.html" class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>About
+                                Us</span></a>
+                        <a href="properties.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Properties</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Services</span></a>
+                        <a href="contact.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Contact</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-cp_text_tertiary font-bold text-lg mb-4">Our Services</h4>
+                    <div class="flex flex-col gap-2">
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Property Sales</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Property Rentals</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Investment
+                                Advisory</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-70 hover:opacity-100"><span>Property
+                                Management</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-cp_text_tertiary font-bold text-lg mb-4">Contact Info</h4>
+                    <div class="flex flex-col gap-3">
+                        <div class="flex items-start gap-3">
+                            <img src="https://picsum.photos/seed/icon-location/24/24" alt="Location"
+                                class="h-6 w-6 mt-0.5 rounded">
+                            <span class="text-cp_text_tertiary opacity-70">123 Prestige Avenue, Beverly Hills, CA
+                                90210</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <img src="https://picsum.photos/seed/icon-phone/24/24" alt="Phone" class="h-6 w-6 rounded">
+                            <span class="text-cp_text_tertiary opacity-70">+1 (310) 555-0123</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <img src="https://picsum.photos/seed/icon-email/24/24" alt="Email" class="h-6 w-6 rounded">
+                            <span class="text-cp_text_tertiary opacity-70">info@prestigerealty.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="border-t border-white/20 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <span class="text-cp_text_tertiary opacity-60 text-sm">2024 Prestige Realty. All Rights Reserved.</span>
+                <div class="flex gap-4">
+                    <a href="#" class="opacity-60 hover:opacity-100"><img
+                            src="https://picsum.photos/seed/social-fb/24/24" alt="Facebook" class="h-6 w-6 rounded"></a>
+                    <a href="#" class="opacity-60 hover:opacity-100"><img
+                            src="https://picsum.photos/seed/social-tw/24/24" alt="Twitter" class="h-6 w-6 rounded"></a>
+                    <a href="#" class="opacity-60 hover:opacity-100"><img
+                            src="https://picsum.photos/seed/social-ig/24/24" alt="Instagram"
+                            class="h-6 w-6 rounded"></a>
+                    <a href="#" class="opacity-60 hover:opacity-100"><img
+                            src="https://picsum.photos/seed/social-li/24/24" alt="LinkedIn" class="h-6 w-6 rounded"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Mobile menu toggle
+            var menuBtn = document.getElementById('mobile-menu-btn');
+            var mobileMenu = document.getElementById('mobile-menu');
+            menuBtn.addEventListener('click', function () {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Animation configs
+            var animationTypes = {
+                'fade-up': { translateY: [60, 0], opacity: [0, 1] },
+                'fade-down': { translateY: [-60, 0], opacity: [0, 1] },
+                'fade-left': { translateX: [-60, 0], opacity: [0, 1] },
+                'fade-right': { translateX: [60, 0], opacity: [0, 1] },
+                'scale-up': { scale: [0.8, 1], opacity: [0, 1] },
+                'fade-in': { opacity: [0, 1] }
+            };
+
+            // Set initial hidden state
+            document.querySelectorAll('[data-animate]').forEach(function (el) {
+                el.style.opacity = '0';
+            });
+
+            document.querySelectorAll('[data-stagger-group]').forEach(function (group) {
+                group.querySelectorAll('[data-stagger-item]').forEach(function (item) {
+                    item.style.opacity = '0';
+                });
+            });
+
+            // Individual animations
+            var observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        var el = entry.target;
+                        var type = el.getAttribute('data-animate');
+                        var delay = parseInt(el.getAttribute('data-delay') || '0');
+                        var config = animationTypes[type] || animationTypes['fade-up'];
+
+                        anime({
+                            targets: el,
+                            translateY: config.translateY || [0, 0],
+                            translateX: config.translateX || [0, 0],
+                            scale: config.scale || [1, 1],
+                            opacity: config.opacity || [0, 1],
+                            duration: 900,
+                            easing: 'easeOutCubic',
+                            delay: delay
+                        });
+
+                        observer.unobserve(el);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('[data-animate]').forEach(function (el) {
+                observer.observe(el);
+            });
+
+            // Stagger group animations
+            var staggerObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        var group = entry.target;
+                        var type = group.getAttribute('data-stagger-group') || 'fade-up';
+                        var items = group.querySelectorAll('[data-stagger-item]');
+                        var config = animationTypes[type] || animationTypes['fade-up'];
+
+                        anime({
+                            targets: items,
+                            translateY: config.translateY || [0, 0],
+                            translateX: config.translateX || [0, 0],
+                            scale: config.scale || [1, 1],
+                            opacity: config.opacity || [0, 1],
+                            duration: 900,
+                            easing: 'easeOutCubic',
+                            delay: anime.stagger(150)
+                        });
+
+                        staggerObserver.unobserve(group);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('[data-stagger-group]').forEach(function (group) {
+                staggerObserver.observe(group);
+            });
+        });
+    </script>
+</body>
+
+</html>
